@@ -97,7 +97,7 @@
   <img src="https://img.shields.io/badge/python-3.10+-blue" alt="python">
   <img src="https://img.shields.io/badge/platform-Windows-lightgrey" alt="platform">
   <img src="https://img.shields.io/badge/inference-Ollama-green" alt="ollama">
-  <img src="https://img.shields.io/badge/license-MIT-brightgreen" alt="license">
+  <img src="https://img.shields.io/badge/license-AGPL--3.0-blue" alt="license">
 </p>
 
 ---
@@ -591,4 +591,4 @@ A: 在FGO设定中，修复特异点的主要动机之一是回收圣杯碎片�
 
 ## License
 
-MIT
+AGPL-3.0
