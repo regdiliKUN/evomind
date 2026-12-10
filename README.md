@@ -1,3 +1,5 @@
+**简体中文** | [English](README.en.md) | [日本語](README.ja.md)
+
 # EvoMind · 自进化学习引擎
 
 > 开发验证：`python -m unittest discover -s tests -p "test_*.py"`、`python tests/run_tests.py --fast`、`node --test tests/frontend_tests.cjs`。快速验证使用临时数据；详见[本轮优化与测量说明](tests/OPTIMIZATION.md)。
